@@ -1,4 +1,4 @@
-|               Maui / iOS+Android / net9/10               |
+|               Maui / iOS+Android / net9/10/11              |
 |:------------------------------------------------------------------------------------------------:|
 | [![NuGet][nuget-img]][nuget-link]  ![Nuget](https://img.shields.io/nuget/dt/Vapolia.WheelPicker) [![][demo-img]][demo-link] |
 |   [GitHub](https://github.com/softlion/WheelPicker-Samples/)                                                                     |
